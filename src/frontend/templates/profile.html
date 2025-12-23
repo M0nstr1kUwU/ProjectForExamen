@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль - AniPrint</title>
+    <link rel="icon" href="../static/pictures/LOGO/AniPrint_logo2.png">
+    <link rel="stylesheet" href="../static/style.css">
+    <link rel="stylesheet" href="../static/style_profile.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="index.html"><h1 id="header_h1">AniPrint</h1></a>
+        </div>
+        <nav id="nav-menu">
+            <a href="index.html">Главная</a>
+            <a href="constructor.html">Заказать</a>
+            <span id="auth-links">
+                <a href="login.html">Вход</a>
+                <a href="register.html">Регистрация</a>
+            </span>
+            <span id="user-links" style="display: none;">
+                <a href="profile.html" id="username-display">Профиль</a>
+                <a href="#" id="logout-btn">Выход</a>
+            </span>
+        </nav>
+    </header>
+
+    <main>
+        <div class="profile-container">
+            <div class="profile-header">
+                <h2>Личный кабинет</h2>
+                <div class="user-info">
+                    <p><strong>Пользователь:</strong> <span id="profile-username">Загрузка...</span></p>
+                    <p><strong>Email:</strong> <span id="profile-email">Загрузка...</span></p>
+                </div>
+            </div>
+        
+            <div class="orders-section">
+                <h3>Мои заказы</h3>
+                <div id="orders-list" class="orders-grid">
+                    <p>Загрузка заказов...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AniPrint. Все права защищены.</p>
+    </footer>
+
+    <script src="../static/scripts/script.js"></script>
+    <script src="../static/scripts/script_profile.js"></script>
+</body>
+</html>

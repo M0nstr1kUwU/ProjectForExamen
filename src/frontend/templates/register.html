@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - AniPrint</title>
+    <link rel="icon" href="../static/pictures/LOGO/AniPrint_logo2.png">
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="index.html"><h1 id="header_h1">AniPrint</h1></a>
+        </div>
+        <nav id="nav-menu">
+            <a href="index.html">Главная</a>
+            <a href="constructor.html">Конструктор</a>
+            <span id="auth-links">
+                <a href="login.html">Вход</a>
+                <a href="register.html">Регистрация</a>в
+            </span>
+            <span id="user-links" style="display: none;">
+                <a href="profile.html" id="username-display">Профиль</a>
+                <a href="#" id="logout-btn">Выход</a>
+            </span>
+        </nav>
+    </header>
+
+    <main>
+        <div class="auth-container">
+            <h2>Регистрация</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="username">Имя пользователя</label>
+                    <input type="text" id="username" name="username" required minlength="3" maxlength="20">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" required minlength="8">
+                </div>
+                <button type="submit" class="submit-btn">Зарегистрироваться</button>
+                <p class="error-msg" id="register-error"></p>
+            </form>
+            <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AniPrint. Все права защищены.</p>
+    </footer>
+
+    <script src="../static/scripts/script.js"></script>
+    <script>
+
+    </script>
+</body>
+</html>
