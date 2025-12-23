@@ -15,5 +15,5 @@ templates_dir = os.path.join(base_dir, "frontend", "templates")
 main_app.mount("/static", StaticFiles(directory=static_dir), name="static")
 main_app.mount("/", StaticFiles(directory=templates_dir, html=True), name="frontend")
 
-if __name__ == "__main__":
-    run("main:main_app", host="localhost", port=8001)
+# if __name__ == "__main__":
+#     run("main:main_app", host="localhost", port=8001)
